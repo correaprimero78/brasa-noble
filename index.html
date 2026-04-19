@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Base del documento y recursos externos que usa la landing -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brasa Noble | Steakhouse</title>
+  <meta
+    name="description"
+    content="Landing page de restaurante steakhouse con menú destacado, reservas, galería y testimonios."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Portada principal con navegación fija y CTA inmediatos -->
+    <header class="site-header" id="inicio">
+      <nav class="navbar">
+        <a class="brand" href="#inicio">
+          <span class="brand-mark">BN</span>
+          <span class="brand-text">
+            <strong>Brasa Noble</strong>
+            <small>Steakhouse & Grill</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#menu">Menú</a>
+          <a href="#galeria">Galería</a>
+          <a href="#testimonios">Opiniones</a>
+          <a href="#reservas">Reservas</a>
+        </div>
+      </nav>
+
+      <section class="hero section">
+        <div class="hero-overlay"></div>
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Cortes premium, brasas intensas, noches memorables</p>
+            <h1>La experiencia parrillera que convierte cada cena en ocasión.</h1>
+            <p class="hero-copy">
+              Carnes seleccionadas, fuego a la vista y una atmósfera elegante para compartir el mejor steakhouse de la ciudad.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#menu">Ver menú</a>
+              <a
+                class="button button-secondary"
+                href="https://wa.me/51999999999?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20Brasa%20Noble"
+                target="_blank"
+                rel="noreferrer"
+              >Reservar mesa</a>
+            </div>
+            <ul class="hero-highlights">
+              <li><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i>Ambiente sofisticado</li>
+              <li><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i>Parrilla al carbón</li>
+              <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Reservas por WhatsApp</li>
+            </ul>
+          </div>
+
+          <aside class="heritage-card reveal">
+            <span class="hero-seal">Selección del chef</span>
+            <h2>Maduración, fuego y servicio con ritual propio.</h2>
+            <p>
+              En Brasa Noble trabajamos cortes seleccionados, cocción precisa a la brasa y una atención cuidada para que cada mesa viva una experiencia completa, de la entrada al último brindis.
+            </p>
+            <ul class="hero-facts">
+              <li>
+                <strong>Dry Aged</strong>
+                <span>Ribeye y bife madurados para lograr textura firme y sabor más profundo.</span>
+              </li>
+              <li>
+                <strong>Barra de autor</strong>
+                <span>Clásicos reinterpretados con bitters, cítricos y notas ahumadas de la casa.</span>
+              </li>
+              <li>
+                <strong>Salón íntimo</strong>
+                <span>Un espacio cálido con luz tenue, madera noble y servicio atento toda la noche.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <!-- Historia breve y ventajas que sostienen la propuesta del restaurante -->
+      <section class="about section" id="nosotros">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Sobre nosotros</p>
+          <h2>Una casa de parrilla donde el producto, el fuego y el servicio importan por igual.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-story reveal">
+            <span class="about-note">Parrilla con identidad propia</span>
+            <p>
+              Brasa Noble nació como una parrilla enfocada en hacer bien lo esencial: cortes de buena procedencia, brasas trabajadas con paciencia, acompañamientos equilibrados y una atención cercana. La idea no es llenar la mesa de artificios, sino servir platos sólidos, bien ejecutados y con personalidad.
+            </p>
+          </article>
+
+          <div class="about-features">
+            <article class="feature-card reveal">
+              <div class="feature-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
+              <h3>Ingredientes frescos</h3>
+              <p>Seleccionamos carnes y vegetales de proveedores locales de alta calidad.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon"><i class="fa-solid fa-medal" aria-hidden="true"></i></div>
+              <h3>20 años de experiencia</h3>
+              <p>Perfeccionamos cortes, maduración y técnica de parrilla desde el primer día.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon"><i class="fa-solid fa-motorcycle" aria-hidden="true"></i></div>
+              <h3>Delivery disponible</h3>
+              <p>Llevamos nuestras especialidades a casa sin perder sabor ni presentación.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menú filtrable con platos destacados y modal para ampliar detalle -->
+      <section class="menu section" id="menu">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Menú destacado</p>
+          <h2>Una selección pensada para mostrar lo mejor de la parrilla y la barra.</h2>
+        </div>
+
+        <div class="menu-controls reveal">
+          <button class="filter-button active" type="button" data-filter="all">Todos</button>
+          <button class="filter-button" type="button" data-filter="entradas">Entradas</button>
+          <button class="filter-button" type="button" data-filter="fuertes">Platos fuertes</button>
+          <button class="filter-button" type="button" data-filter="postres">Postres</button>
+          <button class="filter-button" type="button" data-filter="bebidas">Bebidas</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="dish-card reveal" data-category="entradas" data-name="Provoleta Ahumada" data-price="S/ 32" data-description="Queso provoleta fundido con chimichurri fresco, tomate confitado y pan de masa madre a la parrilla." data-image="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Provoleta ahumada" />
+            <div class="dish-body">
+              <span class="dish-tag">Entrada</span>
+              <h3>Provoleta Ahumada</h3>
+              <p>Provoleta dorada, tomate confitado y pan de masa madre recién marcado.</p>
+              <div class="dish-meta">
+                <strong>S/ 32</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="entradas" data-name="Tartar de Lomo" data-price="S/ 39" data-description="Lomo fino picado a cuchillo, mostaza antigua, alcaparras y crocantes de yuca." data-image="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Tartar de lomo" />
+            <div class="dish-body">
+              <span class="dish-tag">Entrada</span>
+              <h3>Tartar de Lomo</h3>
+              <p>Lomo cortado a cuchillo, aliño clásico y crocante de yuca al lado.</p>
+              <div class="dish-meta">
+                <strong>S/ 39</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="fuertes" data-name="Ribeye Signature" data-price="S/ 96" data-description="Ribeye de 350 g con mantequilla de ajo rostizado, papas crocantes y verduras grilladas." data-image="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80" alt="Ribeye signature" />
+            <div class="dish-body">
+              <span class="dish-tag">Plato fuerte</span>
+              <h3>Ribeye Signature</h3>
+              <p>Ribeye jugoso de 350 g con mantequilla de ajo y papas crocantes.</p>
+              <div class="dish-meta">
+                <strong>S/ 96</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="fuertes" data-name="Tomahawk de la Casa" data-price="S/ 168" data-description="Tomahawk para compartir, sellado al carbón y terminado con sal de escamas y salsa de vino tinto." data-image="https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=900&q=80" alt="Tomahawk de la casa" />
+            <div class="dish-body">
+              <span class="dish-tag">Plato fuerte</span>
+              <h3>Tomahawk de la Casa</h3>
+              <p>Tomahawk para compartir, sellado al carbón y servido en su punto.</p>
+              <div class="dish-meta">
+                <strong>S/ 168</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="postres" data-name="Volcán de Cacao" data-price="S/ 28" data-description="Bizcocho tibio de chocolate 70%, centro líquido y helado artesanal de vainilla." data-image="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80" alt="Volcán de cacao" />
+            <div class="dish-body">
+              <span class="dish-tag">Postre</span>
+              <h3>Volcán de Cacao</h3>
+              <p>Bizcocho tibio de cacao con centro líquido y helado de vainilla.</p>
+              <div class="dish-meta">
+                <strong>S/ 28</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="postres" data-name="Cheesecake Brulee" data-price="S/ 26" data-description="Cheesecake cremoso con costra caramelizada, frutos rojos y crocante de almendras." data-image="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80" alt="Cheesecake brulee" />
+            <div class="dish-body">
+              <span class="dish-tag">Postre</span>
+              <h3>Cheesecake Brulee</h3>
+              <p>Cheesecake cremoso con costra caramelizada y frutos rojos frescos.</p>
+              <div class="dish-meta">
+                <strong>S/ 26</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="bebidas" data-name="Old Fashioned Noble" data-price="S/ 34" data-description="Whisky infusionado, bitter aromático, azúcar mascabado y twist de naranja flameada." data-image="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=80" alt="Old fashioned noble" />
+            <div class="dish-body">
+              <span class="dish-tag">Bebida</span>
+              <h3>Old Fashioned Noble</h3>
+              <p>Whisky, bitter y naranja flameada con el perfil ahumado de la casa.</p>
+              <div class="dish-meta">
+                <strong>S/ 34</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="bebidas" data-name="Limonada de Maracuyá" data-price="S/ 18" data-description="Refrescante mezcla cítrica con maracuyá natural, hierbabuena y hielo frappé." data-image="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80" alt="Limonada de maracuyá" />
+            <div class="dish-body">
+              <span class="dish-tag">Bebida</span>
+              <h3>Limonada de Maracuyá</h3>
+              <p>Maracuyá natural, limón y hierbabuena para acompañar cualquier corte.</p>
+              <div class="dish-meta">
+                <strong>S/ 18</strong>
+                <button class="text-link" type="button">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Galería visual para enseñar salón, platos y atmósfera -->
+      <section class="gallery section" id="galeria">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Galería</p>
+          <h2>Detalles del salón, fuego y platos que abren el apetito.</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=80">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=80" alt="Interior del restaurante" />
+          </button>
+          <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" alt="Mesa servida" />
+          </button>
+          <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Corte de carne" />
+          </button>
+          <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1200&q=80">
+            <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1200&q=80" alt="Parrilla encendida" />
+          </button>
+          <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80" alt="Bar del restaurante" />
+          </button>
+          <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80" alt="Plato servido" />
+          </button>
+        </div>
+      </section>
+
+      <!-- Slider simple con prueba social, pensado para no depender de librerías externas -->
+      <section class="testimonials section" id="testimonios">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonios</p>
+          <h2>Comentarios de clientes que ya pasaron por la casa.</h2>
+        </div>
+
+        <div class="testimonial-slider reveal">
+          <button class="slider-control prev" type="button" aria-label="Anterior"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+          <div class="testimonial-track">
+            <article class="testimonial-card active">
+              <img src="https://i.pravatar.cc/120?img=32" alt="Avatar de Valeria" />
+              <div class="stars">★★★★★</div>
+              <p>“Pedimos ribeye y provoleta para empezar. Todo llegó bien servido, en buen tiempo y con un punto de cocción exacto.”</p>
+              <h3>Valeria Soto</h3>
+            </article>
+            <article class="testimonial-card">
+              <img src="https://i.pravatar.cc/120?img=12" alt="Avatar de Diego" />
+              <div class="stars">★★★★★</div>
+              <p>“El tomahawk para compartir vale la pena. Buena carne, buena barra y un salón cómodo para ir con amigos o en pareja.”</p>
+              <h3>Diego Ramos</h3>
+            </article>
+            <article class="testimonial-card">
+              <img src="https://i.pravatar.cc/120?img=44" alt="Avatar de Camila" />
+              <div class="stars">★★★★★</div>
+              <p>“Fuimos por una cena de cumpleaños y la atención fue muy buena desde que llegamos. El ambiente se presta para quedarse un buen rato.”</p>
+              <h3>Camila Herrera</h3>
+            </article>
+          </div>
+          <button class="slider-control next" type="button" aria-label="Siguiente"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </section>
+
+      <!-- Contacto y reserva con salida a WhatsApp para hacerlo práctico de verdad -->
+      <section class="reservation section" id="reservas">
+        <div class="reservation-grid">
+          <div class="reservation-copy reveal">
+            <p class="eyebrow">Reservas y contacto</p>
+            <h2>Reserva tu mesa y vive una noche hecha alrededor del fuego.</h2>
+            <p>
+              Abrimos todos los días con atención en salón, pedidos por delivery y reservas para celebraciones especiales.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <h3><i class="fa-regular fa-clock" aria-hidden="true"></i>Horario</h3>
+                <p>Lunes a jueves: 1:00 pm - 11:00 pm</p>
+                <p>Viernes a domingo: 1:00 pm - 12:30 am</p>
+              </div>
+              <div class="contact-item">
+                <h3><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Dirección</h3>
+                <p>Av. Gourmet 245, Miraflores, Lima</p>
+                <p>+51 999 999 999</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="reservation-form reveal">
+            <div class="field-group">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+            </div>
+            <div class="field-row">
+              <div class="field-group">
+                <label for="date">Fecha</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+              <div class="field-group">
+                <label for="time">Hora</label>
+                <input id="time" name="time" type="time" required />
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field-group">
+                <label for="guests">Personas</label>
+                <input id="guests" name="guests" type="number" min="1" max="20" placeholder="4" required />
+              </div>
+              <div class="field-group">
+                <label for="phone">Teléfono</label>
+                <input id="phone" name="phone" type="tel" placeholder="999 999 999" required />
+              </div>
+            </div>
+            <button class="button button-primary" type="submit"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Solicitar reserva</button>
+          </form>
+        </div>
+
+        <div class="map-wrapper reveal">
+          <iframe
+            title="Mapa del restaurante"
+            src="https://www.google.com/maps?q=Miraflores%2C%20Lima&z=14&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer con acceso rápido a las secciones más importantes -->
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <span class="brand-mark">BN</span>
+        <div>
+          <strong>Brasa Noble</strong>
+          <p>Steakhouse & Grill con carácter, fuego y sofisticación.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#inicio"><i class="fa-solid fa-house footer-link-icon" aria-hidden="true"></i>Inicio</a>
+        <a href="#menu"><i class="fa-solid fa-utensils footer-link-icon" aria-hidden="true"></i>Menú</a>
+        <a href="#galeria"><i class="fa-solid fa-camera footer-link-icon" aria-hidden="true"></i>Galería</a>
+        <a href="#reservas"><i class="fa-solid fa-calendar-days footer-link-icon" aria-hidden="true"></i>Reservas</a>
+      </div>
+
+      <div class="footer-socials">
+        <a class="social-link" href="https://instagram.com" target="_blank" rel="noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</a>
+        <a class="social-link" href="https://facebook.com" target="_blank" rel="noreferrer"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i>Facebook</a>
+        <a class="social-link" href="https://wa.me/51999999999" target="_blank" rel="noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</a>
+      </div>
+
+      <p class="footer-copy">© 2026 Brasa Noble. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/51999999999?text=Hola%2C%20quiero%20hacer%20una%20consulta%20sobre%20Brasa%20Noble"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Escribir por WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Modal reutilizable para detalle de platos -->
+  <div class="modal" id="dish-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Cerrar modal">×</button>
+      <img class="modal-image" src="" alt="" />
+      <div class="modal-content">
+        <p class="eyebrow">Especialidad</p>
+        <h3 class="modal-title"></h3>
+        <p class="modal-description"></p>
+        <strong class="modal-price"></strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox para ampliar las fotos de la galería -->
+  <div class="lightbox" id="gallery-lightbox" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="lightbox-panel">
+      <button class="modal-close" type="button" aria-label="Cerrar imagen">×</button>
+      <img class="lightbox-image" src="" alt="Vista ampliada" />
+    </div>
+  </div>
+
+  <!-- Toda la interacción del sitio queda separada aquí -->
+  <script src="js/script.js"></script>
+</body>
+</html>
